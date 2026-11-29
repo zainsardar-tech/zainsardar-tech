@@ -61,30 +61,6 @@ Hi! I'm Muhammad Zain ul Abidin, an AI Engineer and Full Stack Architect passion
 
 ---
 
-## 📊 GitHub Stats & Activity
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=zainsardar-tech&theme=radical&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophies"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=zainsardar-tech&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=zainsardar-tech&theme=radical&hide_border=true" alt="GitHub Streak"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zainsardar-tech&layout=compact&theme=radical&hide_border=true" alt="Top Languages"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=zainsardar-tech&theme=react-dark&hide_border=true&area=true" alt="Contribution Graph"/>
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/zainsardar-tech/zainsardar-tech/output/github-snake-dark.svg" alt="Snake Contribution Graph"/>
-</p>
-
----
 
 ## 🚀 Current Goals
 - Launch 2 independent **AI-powered SaaS products**  
